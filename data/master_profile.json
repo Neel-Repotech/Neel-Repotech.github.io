@@ -158,15 +158,15 @@
       "url_label": "View Experience"
     },
     {
-      "id": "jobflow-ai",
-      "title": "JobFlow AI Career Automation",
-      "subtitle": "Scheduled Job Discovery, ATS Resume Engine & Mobile Approval",
-      "description": "Zero-server automation built with Python, GitHub Actions, GitHub Pages, Google Sheets, Drive, Gmail, and Google Apps Script. Discovers relevant roles twice daily, tailors ATS-friendly PDF resumes and cover letters, updates this portfolio per job requirement, and sends one-tap mobile confirmation emails before contacting HR.",
-      "stack": ["Python", "GitHub Actions", "Google Apps Script", "Gmail API", "Google Sheets", "ReportLab"],
-      "tags": ["power-platform", "m365-support", "sharepoint-admin"],
-      "role_highlight": "Workflow Automation Architecture",
-      "url": "https://github.com/Neel-Repotech/Neel-Repotech.github.io",
-      "url_label": "View Repository"
+      "id": "m365-powershell-ops",
+      "title": "M365 & Exchange PowerShell Automation",
+      "subtitle": "Operational Scripting for Enterprise Admin & ITIL Teams",
+      "description": "Built reusable PowerShell and Exchange PowerShell automation scripts to streamline mailbox provisioning, SharePoint permissions audits, user lifecycle tasks, and recurring L2/L3 support workflows across enterprise Microsoft 365 environments.",
+      "stack": ["PowerShell", "Exchange Online", "Active Directory", "Entra ID", "SCCM", "ITIL"],
+      "tags": ["m365-support", "sharepoint-admin"],
+      "role_highlight": "Automation & Support Engineer",
+      "url": "https://linkedin.com/in/akash-neel",
+      "url_label": "View Experience"
     },
     {
       "id": "bookflow-beauty",
