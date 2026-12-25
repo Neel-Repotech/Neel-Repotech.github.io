@@ -1,10 +1,12 @@
 name: JobFlow AI — Automated Job Search & Portfolio Update
 
 on:
-  schedule:
-    # Twice daily: 09:00 AM IST (03:30 UTC) and 06:00 PM IST (12:30 UTC)
-    - cron: "30 3 * * *"
-    - cron: "30 12 * * *"
+  # Automatic twice-daily runs (09:00 AM & 06:00 PM IST) are now handled by the
+  # active Antigravity scheduled task (syncs Drive, Sheets, Gmail Drafts & GitHub Pages).
+  # Uncomment below only if switching to GitHub Actions + Google Apps Script webhook.
+  # schedule:
+  #   - cron: "30 3 * * *"
+  #   - cron: "30 12 * * *"
   workflow_dispatch:
     inputs:
       max_jobs:
