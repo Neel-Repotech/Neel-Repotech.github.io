@@ -1,0 +1,40 @@
+{
+  "last_updated": "2026-12-25T06:13:06Z",
+  "active_job_count": 3,
+  "trending_skills": [
+    "Azure",
+    "Active Directory",
+    "Microsoft 365",
+    "Azure AD",
+    "Intune",
+    "Governance",
+    "Entra ID",
+    "Power BI"
+  ],
+  "recent_matched_roles": [
+    {
+      "job_id": "unio-digital-0963cbfb",
+      "company": "Unio Digital",
+      "role_title": "Tier III Service Desk Engineer",
+      "match_score": 57,
+      "location": "Worldwide",
+      "date_found": "2026-12-25"
+    },
+    {
+      "job_id": "orion-innovati-408e7db7",
+      "company": "Orion Innovation",
+      "role_title": "206840 - Data Architect-Snr",
+      "match_score": 56,
+      "location": "Anywhere",
+      "date_found": "2026-12-25"
+    },
+    {
+      "job_id": "swisspeak-part-9a9ec255",
+      "company": "SwissPeak Partners GmbH",
+      "role_title": "Software Test Engineer",
+      "match_score": 46,
+      "location": "Remote job",
+      "date_found": "2026-12-25"
+    }
+  ]
+}

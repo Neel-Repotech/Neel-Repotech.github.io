@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Neel — Power Platform Developer, M365 &amp; Application Support Engineer</title>
+  <meta name="description" content="Portfolio of Akash Neel — Power Platform Developer, Application Support Engineer, and Microsoft 365 &amp; Azure specialist based in Pune, India with 4+ years of enterprise experience." />
+  <meta property="og:title" content="Akash Neel — Power Platform &amp; Microsoft 365 Engineer" />
+  <meta property="og:description" content="Enterprise Power Apps, Power Automate, Dataverse, SharePoint Online, Exchange Online, Azure &amp; L2/L3 Application Support." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <div id="tailored-banner" class="tailored-banner" hidden aria-live="polite">
+    <div class="container tailored-banner-inner">
+      <div class="tailored-banner-copy">
+        <span class="tailored-kicker">Tailored Portfolio View</span>
+        <strong id="tailored-title"></strong>
+        <span id="tailored-meta" class="tailored-meta"></span>
+      </div>
+      <div class="tailored-banner-actions">
+        <a id="tailored-email-cta" class="btn btn-primary btn-sm" href="mailto:akashrameshneel@gmail.com">Reply via Email</a>
+        <button id="tailored-reset-btn" class="btn btn-ghost btn-sm" type="button">View Full Portfolio</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span class="brand-text">Akash Neel</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="print-resume-btn" class="btn btn-outline btn-sm" type="button">Print Resume</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-meta-row">
+          <span class="hero-location" id="hero-location">Pune, Maharashtra, India</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span class="hero-availability">Open to Pune, Remote India &amp; Global Remote</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-name">Akash Neel</h1>
+        <p class="hero-headline" id="hero-headline">
+          Power Platform Developer · Application Support Engineer · M365 &amp; Azure Specialist
+        </p>
+
+        <p class="hero-summary" id="hero-summary"></p>
+
+        <div class="hero-cta-row">
+          <a id="hero-email-btn" class="btn btn-primary" href="mailto:akashrameshneel@gmail.com">Email Me</a>
+          <a id="hero-linkedin-btn" class="btn btn-outline" href="https://linkedin.com/in/akash-neel" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a id="hero-github-btn" class="btn btn-outline" href="https://github.com/Neel-Repotech" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a id="hero-phone-link" class="hero-phone" href="tel:+919623463854">+91-9623463854</a>
+        </div>
+
+        <div class="lens-bar" role="tablist" aria-label="Filter portfolio focus by role">
+          <span class="lens-label">Role Focus</span>
+          <div class="lens-tabs">
+            <button type="button" class="lens-tab is-active" role="tab" aria-selected="true" data-lens="all" id="lens-all">All Specialties</button>
+            <button type="button" class="lens-tab" role="tab" aria-selected="false" data-lens="power-platform" id="lens-power-platform">Power Platform</button>
+            <button type="button" class="lens-tab" role="tab" aria-selected="false" data-lens="m365-support" id="lens-m365-support">M365 &amp; App Support</button>
+            <button type="button" class="lens-tab" role="tab" aria-selected="false" data-lens="sharepoint-admin" id="lens-sharepoint-admin">SharePoint &amp; Automation</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-section" aria-label="Key career metrics">
+      <div class="container">
+        <div id="metrics-grid" class="metrics-grid"></div>
+      </div>
+    </section>
+
+    <section id="market-sync" class="sync-strip" aria-label="Automated portfolio sync status" hidden>
+      <div class="container sync-inner">
+        <div class="sync-left">
+          <span class="sync-label">Auto-Synced</span>
+          <span id="sync-updated" class="sync-date"></span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span id="sync-jobs" class="sync-jobs"></span>
+        </div>
+        <div id="sync-skills" class="sync-skills"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Experience</h2>
+          <p>Enterprise application ownership, L2/L3 production support, and team leadership since 2022.</p>
+        </div>
+        <div id="experience-list" class="experience-list"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Work &amp; Architecture</h2>
+          <p>Production enterprise systems and practical automation built to eliminate manual operations.</p>
+        </div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Technical Stack</h2>
+          <p>Core capabilities organized by delivery domain. Matched requirements highlight automatically for tailored links.</p>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="credentials" class="section section-alt">
+      <div class="container credentials-layout">
+        <div class="credentials-col">
+          <div class="section-head">
+            <h2>Certifications</h2>
+            <p>Verified cloud, Linux, analytics, and Microsoft ecosystem credentials.</p>
+          </div>
+          <ul id="certifications-list" class="credentials-list"></ul>
+        </div>
+        <div class="credentials-col">
+          <div class="section-head">
+            <h2>Education</h2>
+            <p>Engineering foundation in Pune, Maharashtra.</p>
+          </div>
+          <div id="education-list" class="education-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card">
+        <div class="contact-copy">
+          <h2>Let&rsquo;s Talk About Your Role</h2>
+          <p>Available for Power Platform Developer, Application Support Engineer (L2/L3), SharePoint Online, and Microsoft 365 &amp; Azure roles across Pune, Remote India, and Global Remote teams.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:akashrameshneel@gmail.com">akashrameshneel@gmail.com</a>
+          <a class="btn btn-outline" href="tel:+919623463854">+91-9623463854</a>
+          <a class="btn btn-outline" href="https://linkedin.com/in/akash-neel" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="footer-year">2026</span> Akash Neel · Pune, India</span>
+      <span class="footer-note">Auto-updated via GitHub Actions &amp; JobFlow AI</span>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

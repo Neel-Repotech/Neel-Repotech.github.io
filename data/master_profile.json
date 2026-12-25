@@ -1,0 +1,257 @@
+{
+  "identity": {
+    "full_name": "Akash Neel",
+    "legal_name": "Akash Ramesh Neel",
+    "headline": "Power Platform Developer · Application Support Engineer · M365 & Azure Specialist",
+    "location": "Pune, Maharashtra, India",
+    "phone": "+91-9623463854",
+    "email": "akashrameshneel@gmail.com",
+    "linkedin": "https://linkedin.com/in/akash-neel",
+    "github": "https://github.com/Neel-Repotech",
+    "portfolio_url": "https://neel-repotech.github.io",
+    "years_experience": "4+",
+    "experience_since": "Sep 2022"
+  },
+  "summary_base": "Results-driven Power Platform Developer and Application Support Engineer with 4+ years of experience across Microsoft Power Platform, Microsoft 365 Administration, SharePoint Online, Exchange Online, and Azure Cloud Support. Experienced in building and supporting 3 enterprise-grade Power Platform applications across Finance, Research, and Supply Chain domains, leading an 18-member enterprise support team, and delivering L2/L3 production support, ALM governance, REST API integrations, and PowerShell automation.",
+  "summary_by_lens": {
+    "power-platform": "Power Platform Developer with 4+ years of enterprise experience building Canvas Apps, Model-Driven Apps, Power Automate cloud flows, Dataverse solutions, Power Pages, and Copilot Studio integrations. Currently solely owning development, enhancement, ALM deployment, and L3 support for 3 enterprise Power Platform applications across Finance, Research, and Supply Chain domains with SQL Server, REST API, Azure Functions, and Azure Logic Apps integrations.",
+    "m365-support": "Application Support Engineer and Microsoft 365 Administrator with 4+ years of L2/L3 enterprise operations across SharePoint Online, Exchange Online, Teams, OneDrive, SCCM, Intune, Active Directory, and Entra ID. Previously led an 18-member support team at HCLTech maintaining strict SLA compliance, RCA documentation, ITIL workflows, and ServiceNow/Dynamics 365 incident management.",
+    "sharepoint-admin": "SharePoint Online & Microsoft 365 Specialist with 4+ years of experience managing ShareGate classic-to-modern migrations, tenant governance, Exchange PowerShell scripting, and Power Automate/Power Apps workflow digitization. Skilled in migration assessments, post-migration validation, user enablement, and L2/L3 enterprise escalations."
+  },
+  "metrics": [
+    { "value": "4+ yrs", "label": "Enterprise IT & Power Platform" },
+    { "value": "3", "label": "Production Apps Owned End-to-End" },
+    { "value": "18", "label": "Support Engineers Led at HCLTech" },
+    { "value": "L2 / L3", "label": "ITIL, Dynamics 365 & ServiceNow" }
+  ],
+  "skill_groups": [
+    {
+      "category": "Power Platform",
+      "lens": "power-platform",
+      "skills": ["Power Apps", "Canvas Apps", "Model-Driven Apps", "Power Automate", "Dataverse", "Power Fx", "Power Pages", "Copilot Studio", "Custom Connectors", "ALM & Governance"]
+    },
+    {
+      "category": "Microsoft 365 & Identity",
+      "lens": "m365-support",
+      "skills": ["SharePoint Online", "Exchange Online", "Microsoft Teams", "OneDrive", "SCCM", "Intune", "Active Directory", "Entra ID", "ShareGate"]
+    },
+    {
+      "category": "Azure & DevOps",
+      "lens": "power-platform",
+      "skills": ["Azure Functions", "Azure Logic Apps", "Azure DevOps", "Azure Boards", "CI/CD Pipelines", "Application Insights", "DLP Policies"]
+    },
+    {
+      "category": "Development & Integration",
+      "lens": "power-platform",
+      "skills": ["REST APIs", "SQL Server", "JSON", "GitHub", "Next.js", "TypeScript", "Python", "Supabase", "Enterprise Integrations"]
+    },
+    {
+      "category": "Support & ITSM",
+      "lens": "m365-support",
+      "skills": ["Dynamics 365 Ticketing", "ServiceNow", "Incident Management", "Root Cause Analysis", "ITIL Operations", "SLA Management", "Agile & Scrum"]
+    },
+    {
+      "category": "Automation & Analytics",
+      "lens": "sharepoint-admin",
+      "skills": ["PowerShell", "Exchange PowerShell", "Power BI", "Workflow Automation", "Nexthink Analytics", "AI-assisted Development"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "ALTEN Global Technologies Solutions",
+      "role": "Application Support Engineer / Power Platform Developer",
+      "period": "May 2025 – Present",
+      "location": "Pune, India",
+      "bullets": [
+        {
+          "text": "Solely managing development, enhancement, deployment, and production support for 3 enterprise Power Platform applications serving Finance, Research, and Supply Chain business domains.",
+          "tags": ["power-platform", "m365-support", "sharepoint-admin"]
+        },
+        {
+          "text": "Designed and developed scalable Power Apps Canvas Apps and Power Automate cloud flows using reusable Power Fx components and optimized architecture patterns.",
+          "tags": ["power-platform"]
+        },
+        {
+          "text": "Gathering business requirements directly from Product Owners through Agile sprint planning, backlog grooming, and stakeholder sync-up meetings.",
+          "tags": ["power-platform", "m365-support"]
+        },
+        {
+          "text": "Managing user stories, tasks, bugs, and backlog items through Azure Boards within Agile and Scrum delivery methodology.",
+          "tags": ["power-platform"]
+        },
+        {
+          "text": "Providing L3 production support, incident troubleshooting, root cause analysis, enhancement delivery, and application monitoring using Dynamics 365 ticketing platform.",
+          "tags": ["m365-support", "power-platform"]
+        },
+        {
+          "text": "Built integrations using SharePoint Online, Dataverse, SQL Server, REST APIs, Azure Functions, Azure Logic Apps, and Microsoft 365 services.",
+          "tags": ["power-platform", "sharepoint-admin"]
+        },
+        {
+          "text": "Implemented ALM processes, Dev/Test/Prod deployment strategies, Power Platform governance, and environment management.",
+          "tags": ["power-platform", "sharepoint-admin"]
+        },
+        {
+          "text": "Collaborating with an Agile team of 6 members including developers, analysts, business stakeholders, and product owners.",
+          "tags": ["power-platform", "m365-support"]
+        }
+      ]
+    },
+    {
+      "company": "HCLTech",
+      "role": "IT Analyst 3 | SharePoint & M365 Application Support Engineer",
+      "period": "Sep 2022 – Apr 2025",
+      "location": "Pune, India",
+      "bullets": [
+        {
+          "text": "Led a support team of 18 members for enterprise Microsoft 365 and SharePoint support operations while ensuring SLA compliance and service quality.",
+          "tags": ["m365-support", "sharepoint-admin"]
+        },
+        {
+          "text": "Managed SharePoint Online migration projects using ShareGate from classic to modern architecture.",
+          "tags": ["sharepoint-admin", "m365-support"]
+        },
+        {
+          "text": "Provided L2/L3 support for Exchange Online, SharePoint Online, Outlook, OneDrive, SCCM, Intune, Active Directory, and Microsoft Office applications.",
+          "tags": ["m365-support", "sharepoint-admin"]
+        },
+        {
+          "text": "Worked extensively with ServiceNow ticketing platform for incident management, request handling, escalation management, and RCA documentation.",
+          "tags": ["m365-support"]
+        },
+        {
+          "text": "Developed Power Apps and Power Automate workflows integrated with SharePoint Online and Microsoft 365 services.",
+          "tags": ["power-platform", "sharepoint-admin"]
+        },
+        {
+          "text": "Created PowerShell and Exchange PowerShell automation scripts for administrative tasks and operational efficiency.",
+          "tags": ["sharepoint-admin", "m365-support"]
+        },
+        {
+          "text": "Performed migration assessments, troubleshooting, governance analysis, post-migration validation, and end-user support.",
+          "tags": ["sharepoint-admin", "m365-support"]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "enterprise-power-platform",
+      "title": "Enterprise Power Platform Suite",
+      "subtitle": "Finance, Research & Supply Chain Production Apps",
+      "description": "End-to-end ownership of 3 business-critical Power Platform applications spanning Canvas Apps, Power Automate cloud flows, reusable Power Fx components, Dataverse/SQL Server backends, Azure Functions, Azure Logic Apps, and Dev/Test/Prod ALM governance.",
+      "stack": ["Power Apps", "Power Automate", "Dataverse", "Power Fx", "Azure Functions", "SQL Server"],
+      "tags": ["power-platform", "m365-support"],
+      "role_highlight": "Sole Developer & L3 Owner",
+      "url": "https://linkedin.com/in/akash-neel",
+      "url_label": "View Experience"
+    },
+    {
+      "id": "sharepoint-migration",
+      "title": "SharePoint Classic-to-Modern Migration",
+      "subtitle": "Enterprise M365 Governance & ShareGate Delivery",
+      "description": "Led SharePoint Online migration waves from classic to modern sites using ShareGate, covering pre-migration assessments, permissions governance, PowerShell automation, post-migration validation, and L2/L3 escalation management.",
+      "stack": ["SharePoint Online", "ShareGate", "PowerShell", "Exchange Online", "ServiceNow"],
+      "tags": ["sharepoint-admin", "m365-support"],
+      "role_highlight": "Migration & Support Lead (18-member team)",
+      "url": "https://linkedin.com/in/akash-neel",
+      "url_label": "View Experience"
+    },
+    {
+      "id": "jobflow-ai",
+      "title": "JobFlow AI Career Automation",
+      "subtitle": "Scheduled Job Discovery, ATS Resume Engine & Mobile Approval",
+      "description": "Zero-server automation built with Python, GitHub Actions, GitHub Pages, Google Sheets, Drive, Gmail, and Google Apps Script. Discovers relevant roles twice daily, tailors ATS-friendly PDF resumes and cover letters, updates this portfolio per job requirement, and sends one-tap mobile confirmation emails before contacting HR.",
+      "stack": ["Python", "GitHub Actions", "Google Apps Script", "Gmail API", "Google Sheets", "ReportLab"],
+      "tags": ["power-platform", "m365-support", "sharepoint-admin"],
+      "role_highlight": "Workflow Automation Architecture",
+      "url": "https://github.com/Neel-Repotech/Neel-Repotech.github.io",
+      "url_label": "View Repository"
+    },
+    {
+      "id": "bookflow-beauty",
+      "title": "BookFlow Beauty Marketplace MVP",
+      "subtitle": "Next.js, TypeScript & Supabase Booking Platform",
+      "description": "Full-stack marketplace MVP for local artists and customers featuring a searchable directory, artist self-registration, Supabase-backed booking enquiries, nearest-first lead offers, admin profile approval, SEO metadata, and an automated offer-expiry cron endpoint.",
+      "stack": ["Next.js", "TypeScript", "Supabase", "REST APIs", "Cron Automation"],
+      "tags": ["power-platform"],
+      "role_highlight": "Personal Full-Stack Project",
+      "url": "https://github.com/Neel-Repotech/Neel-Repotech/tree/main/bookflow-ai-mvp",
+      "url_label": "View Code"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Certified: Azure Administrator Associate (AZ-104)",
+      "issuer": "Microsoft",
+      "note": "Enterprise Azure Administration"
+    },
+    {
+      "name": "Nexthink Administrator Certification",
+      "issuer": "Nexthink",
+      "note": "IT Analytics & Endpoint Experience"
+    },
+    {
+      "name": "Associate Cloud Engineer Certification",
+      "issuer": "Cloud Foundations",
+      "note": "Cloud Infrastructure & Operations"
+    },
+    {
+      "name": "LFS101x: Introduction to Linux",
+      "issuer": "The Linux Foundation",
+      "note": "Linux System Fundamentals"
+    },
+    {
+      "name": "Power Platform Track (PL-100, PL-200, PL-400 Concepts)",
+      "issuer": "Applied Enterprise Knowledge",
+      "note": "App Maker, Functional Consultant & Developer"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (Mechanical Engineering)",
+      "institution": "MIT College of Engineering (Maharashtra Institute of Technology), Pune",
+      "year": "2020",
+      "detail": "CGPA: 7.88"
+    }
+  ],
+  "search_config": {
+    "target_queries": [
+      "Power Platform",
+      "Power Apps",
+      "Power Automate",
+      "SharePoint",
+      "Microsoft 365",
+      "Application Support",
+      "Azure Support",
+      "ServiceNow",
+      "Technical Support Engineer"
+    ],
+    "preferred_locations": [
+      "pune",
+      "india",
+      "remote",
+      "worldwide",
+      "anywhere",
+      "apac",
+      "global",
+      "emea",
+      "hybrid"
+    ],
+    "exclude_keywords": [
+      "unpaid",
+      "intern",
+      "internship",
+      "phd required",
+      "director of",
+      "vice president",
+      "vp of",
+      "chief ",
+      "10+ years",
+      "12+ years",
+      "15+ years"
+    ],
+    "min_match_score": 30,
+    "max_jobs_per_run": 8
+  }
+}
