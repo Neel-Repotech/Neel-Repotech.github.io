@@ -33,7 +33,7 @@
     {
       "category": "Microsoft 365 & Identity",
       "lens": "m365-support",
-      "skills": ["SharePoint Online", "Exchange Online", "Microsoft Teams", "OneDrive", "SCCM", "Intune", "Active Directory", "Entra ID", "ShareGate"]
+      "skills": ["Microsoft 365", "SharePoint Online", "Exchange Online", "Microsoft Teams", "OneDrive", "SCCM", "Intune", "Active Directory", "Entra ID", "ShareGate"]
     },
     {
       "category": "Azure & DevOps",

@@ -24,7 +24,16 @@
     if (!state.activeJob) return false;
     const s = normalize(skill);
     const matched = (state.activeJob.matched_keywords || []).map(normalize);
-    return matched.some((kw) => s.includes(kw) || kw.includes(s));
+    const aliases = {
+      "entra id": ["azure ad", "entra id"],
+      "microsoft 365": ["m365", "office 365", "microsoft 365"],
+      "power apps": ["powerapps", "power apps"],
+      "power automate": ["powerautomate", "power automate"],
+    };
+    const expanded = aliases[s] || [s];
+    return matched.some((kw) =>
+      expanded.some((term) => term === kw || term.includes(kw) || kw.includes(term))
+    );
   }
 
   function getActiveSummary() {

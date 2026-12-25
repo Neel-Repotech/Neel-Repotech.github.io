@@ -395,6 +395,9 @@ a {
 }
 
 /* Sections */
+section[id] {
+  scroll-margin-top: 84px;
+}
 .section {
   padding: 4rem 0;
 }
